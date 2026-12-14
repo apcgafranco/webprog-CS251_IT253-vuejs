@@ -2,117 +2,109 @@
 <html>
 <head>
   <title>My first Vue page</title>
-<link rel="stylesheet" href="css/style.css?version=0.1">
-<link rel="stylesheet" href="css/css-grid.css">
-<link rel="stylesheet" href="css/flexbox.css?version=0.2">
-<link rel="stylesheet" href="css/food.css">
-
-
+  <link rel="stylesheet" href="home/css/style.css?version=0.1">
+  <link rel="stylesheet" href="home/css/css-grid.css">
+  <link rel="stylesheet" href="home/css/flexbox.css?version=0.2">
+  <link rel="stylesheet" href="home/css/food.css">
 </head>
 <body>
 
-<h1>Vue Example</h1>
+  <h1>Vue Example</h1>
 
-<p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
+  <p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
 
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
 
-<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
-
-<div id="app">
-  {{ message }}
-</div>
-
-<div id="app2">
-  <div>
-    <figure v-for="x in manyFoods">
-      <img v-bind:src="x.url">
-      <figcaption>{{ x.name }}</figcaption>
-    </figure>
+  <div id="app">
+    {{ message }}
   </div>
 
-
-</div>
-<script src="js/vue.js"></script>
-<script src="js/food.js"></script>
-
-
-<h1>Personal Profile Web page </h1> 
-<div class="container">
-  <div>1
-      <h2>About Me:</h2> 
-  <p>Hey! My name is <span class="highlight">Gian Franco</span>, I am a COMPSCI Student from the school <a href="https://www.apc.edu.ph" target="_blank"> APC</a>. I love coding and figuring out ways to create new things.</p>  
+  <div id="app2">
+    <div>
+      <figure v-for="x in manyFoods">
+        <img v-bind:src="x.url">
+        <figcaption>{{ x.name }}</figcaption>
+      </figure>
+    </div>
   </div>
 
-  <div>2
-          <h2>Education / Achievements</h2>  
-      <table border="1">  
+  <script src="home/js/vue.js"></script>
+  <script src="home/js/food.js"></script>
 
-        <tr>  
-          <th>Level</th>  
-          <th>School</th>  
-        </tr>  
+  <h1>Personal Profile Web page</h1>
+  <div class="container">
+    <div>1
+      <h2>About Me:</h2>
+      <p>Hey! My name is <span class="highlight">Gian Franco</span>, I am a COMPSCI Student from the school <a href="https://www.apc.edu.ph" target="_blank">APC</a>. I love coding and figuring out ways to create new things.</p>
+    </div>
 
-        <tr>  
-          <td>Middle School to High School</td>  
-          <td>Maddalena Starace School</td>  
-        </tr>  
+    <div>2
+      <h2>Education / Achievements</h2>
+      <table border="1">
+        <tr>
+          <th>Level</th>
+          <th>School</th>
+        </tr>
+        <tr>
+          <td>Middle School to High School</td>
+          <td>Maddalena Starace School</td>
+        </tr>
+        <tr>
+          <td>Senior High School</td>
+          <td>Asia Pacific College</td>
+        </tr>
+        <tr>
+          <td>College</td>
+          <td>Asia Pacific College</td>
+        </tr>
+      </table>
+    </div>
 
-        <tr>  
-          <td>Senior High School</td>  
-          <td>Asia Pacific College</td>  
-        </tr>  
-        <tr>  
-          <td>College</td>  
-          <td>Asia Pacific College</td>  
-        </tr>  
-      </table>  
-  </div>
-
-  <div>3
-      <h3>Achievements</h3> 
+    <div>3
+      <h3>Achievements</h3>
       <div class="container_flex">
-      <ul>  
-        <li>Honors in High School</li>  
-      </ul> 
-      </div> 
-  </div>  
+        <ul>
+          <li>Honors in High School</li>
+        </ul>
+      </div>
+    </div>
 
-  <div>4
-      <h2>Course</h2>  
-      <p>Computer Science</p>  
-  </div>
+    <div>4
+      <h2>Course</h2>
+      <p>Computer Science</p>
+    </div>
 
-  <div>5
-      <h2>IT Experience</h2>  
-      <ol>  
-        <li>Coded games</li>  
-        <li>Created a few sites</li>  
-        <li>Created apps</li>  
+    <div>5
+      <h2>IT Experience</h2>
+      <ol>
+        <li>Coded games</li>
+        <li>Created a few sites</li>
+        <li>Created apps</li>
       </ol>
-  </div>
-  <div>6
-      <h2>Hobbies / Interests</h2>  
-      <ul>  
-        <li>Gym</li>  
-        <li>Playing the guitar</li>  
-        <li>Boxing</li>  
-        <li>Muay Thai</li>  
-      </ul>  
-  </div> 
+    </div>
 
-  <div>7
-      <h2>Goals in Life / Dream</h2>  
+    <div>6
+      <h2>Hobbies / Interests</h2>
+      <ul>
+        <li>Gym</li>
+        <li>Playing the guitar</li>
+        <li>Boxing</li>
+        <li>Muay Thai</li>
+      </ul>
+    </div>
+
+    <div>7
+      <h2>Goals in Life / Dream</h2>
       <p>To become successful and live life to the fullest while being happy and fulfilled with how I am and how I live.</p>
+    </div>
+
+    <div>8
+      <h2>Picture Gallery</h2>
+      <img src="gym.jpeg" alt="Me at the gym" width="300">
+      <img src="movie.jpeg" alt="In the Movies" width="300">
+      <img src="music.jpeg" alt="Listening to Music" width="300">
+    </div>
   </div>
-
-  <div>8
-  <h2>Picture Gallery</h2>  
-  <img src="gym.jpeg" alt="Me at the gym" width="300">  
-  <img src="movie.jpeg" alt="In the Movies" width="300">  
-  <img src="music.jpeg" alt="Listening to Music" width="300">  
-  </div>    
-
-  </div> 
 
 </body>
 </html>
