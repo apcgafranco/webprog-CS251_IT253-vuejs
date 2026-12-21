@@ -7,7 +7,7 @@
 export default {
   data() {
     return {
-      message: 'This is some text. Helloi Philippines!'
+      message: 'This is some text. Hello Philippines!'
     };
   }
 };
