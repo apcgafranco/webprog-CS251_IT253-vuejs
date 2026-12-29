@@ -20,4 +20,3 @@
 
 <script></script>
 <style></style>
-```[cite: 6]
